@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Dinyad%20Tavakoli&fontSize=54&fontColor=F9F3FF&fontAlignY=40&desc=Backend%20Engineering%20%7C%20Machine%20Learning%20%7C%20Applied%20AI&descSize=15&descColor=E5D2F2&descAlignY=62&color=0:140B1B,45:245747,100:397A61" width="100%" alt="Dinyad Tavakoli — Backend Engineering, Machine Learning and Applied AI" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Dinyad%20Tavakoli&fontSize=54&fontColor=F1F5F2&fontAlignY=40&desc=Backend%20Engineering%20%7C%20Machine%20Learning%20%7C%20Applied%20AI&descSize=15&descColor=BFD8C8&descAlignY=62&color=0:14251F,45:245747,100:397A61" width="100%" alt="Dinyad Tavakoli — Backend Engineering, Machine Learning and Applied AI" />
 
 **Backend Developer · AI-Native Application Builder**
 
 <p align="center"><strong><em>Building scalable backend systems and developing AI-native applications that bring intelligent capabilities into practical software.</em></strong></p>
-<p align="center"><a href="mailto:dinyadtavakoli01@gmail.com"><img src="https://img.shields.io/badge/GET%20IN%20TOUCH-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch" /></a></p>
+<p align="center"><a href="mailto:dinyadtavakoli01@gmail.com"><img src="https://img.shields.io/badge/GET%20IN%20TOUCH-245747?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch" /></a></p>
 
 </div>
 
