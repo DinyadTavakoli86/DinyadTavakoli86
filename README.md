@@ -28,6 +28,10 @@ I build <strong>reliable backend systems</strong> and <strong>AI-powered applica
   <br/><sub><strong>Python</strong></sub>
 </td>
 <td align="center" width="20%">
+  <img src="https://cdn.simpleicons.org/php/777BB4" height="36" alt="PHP" />
+  <br/><sub><strong>PHP</strong></sub>
+</td>
+<td align="center" width="20%">
   <img src="https://cdn.simpleicons.org/fastapi/009688" height="36" alt="FastAPI" />
   <br/><sub><strong>FastAPI</strong></sub>
 </td>
