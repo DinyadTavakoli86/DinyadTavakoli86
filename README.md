@@ -4,9 +4,6 @@
 
 **Machine Learning Enthusiast · Python Developer · Data Explorer**
 
-[![GitHub followers](https://img.shields.io/github/followers/DinyadTavakoli86?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=2563EB)](https://github.com/DinyadTavakoli86?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=DinyadTavakoli86&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS)](https://github.com/DinyadTavakoli86)
-
 </div>
 
 ## 🚀 About Me
