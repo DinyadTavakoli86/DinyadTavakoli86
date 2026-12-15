@@ -1,60 +1,114 @@
 <div align="center">
 
-# Hi, I'm Dinyad Tavakoli 👋
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0B1220,55:172554,100:1E3A8A&text=Dinyad%20Tavakoli&fontColor=E5E7EB&fontSize=46&fontAlignY=38&desc=Backend%20Development%20%7C%20Applied%20AI&descAlignY=60&descSize=17"
+  width="100%"
+  alt="Dinyad Tavakoli — Backend Development and Applied AI"
+/>
 
-**Machine Learning Enthusiast · Python Developer · Data Explorer**
-
-</div>
-
-## 🚀 About Me
-
-- 📍 Based in **Iran**
-- 🤖 Building practical projects in **Machine Learning** and **Data Science**
-- 📊 Interested in data analysis, feature engineering, model development, and predictive modeling
-- 🌱 Continuously learning through hands-on experiments and project-based work
-- 🤝 Open to collaboration on Python and machine-learning projects
-
-## 🛠️ Technologies
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img alt="Pandas" src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img alt="Scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
-## ⭐ Featured Project
-
-<a href="https://github.com/DinyadTavakoli86/machine-learning-projects">
-  <img align="right" width="46%" src="https://github-readme-stats.vercel.app/api/pin/?username=DinyadTavakoli86&repo=machine-learning-projects&theme=tokyonight&hide_border=true" />
+<a href="https://readme-typing-svg.demolab.com">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=93C5FD&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;Python+%26+FastAPI+Backend+Developer;Machine+Learning+%26+LLM+Enthusiast;Building+practical+software+with+AI"
+    alt="Typing introduction"
+  />
 </a>
 
-### [Machine Learning Projects](https://github.com/DinyadTavakoli86/machine-learning-projects)
-
-A collection of practical machine-learning projects covering:
-
-- Data analysis and cleaning
-- Feature engineering
-- Model development and evaluation
-- Predictive modeling workflows
-
-## 📈 GitHub Insights
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DinyadTavakoli86&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DinyadTavakoli86&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+<p>
+  <a href="https://github.com/DinyadTavakoli86">
+    <img src="https://img.shields.io/badge/GitHub-DinyadTavakoli86-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  </a>
+</p>
 
 </div>
 
-## 📫 Connect
+---
 
-- 💻 [GitHub](https://github.com/DinyadTavakoli86)
+## 👨‍💻 About Me
+
+I'm a Computer Engineering student interested in building reliable backend systems and practical AI-powered applications.
+
+- 🔧 Developing backend APIs with **Python** and **FastAPI**.
+- 🧠 Learning and applying **Machine Learning** algorithms.
+- 🤖 Exploring **LLM applications, RAG, and AI agents**.
+- 🗄️ Working with relational databases, **SQLAlchemy**, and **Alembic**.
+- 📚 Improving my engineering skills through hands-on projects.
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages & Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,git,github&theme=dark" alt="Python, FastAPI, SQLite, Git and GitHub" />
+  <br/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Alembic-5C4EE5?style=flat-square" alt="Alembic" />
+</p>
+
+### Machine Learning & AI
+
+<p>
+  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark" alt="NumPy, Pandas and scikit-learn" />
+  <br/>
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" alt="LangChain" />
+  <img src="https://img.shields.io/badge/CrewAI-20232A?style=flat-square" alt="CrewAI" />
+</p>
+
+### Currently Exploring
+
+`RAG` · `LLM Applications` · `Agentic AI` · `Backend Architecture`
+
+---
+
+## 🚀 Featured Work
+
+### [FreeAmir](https://github.com/DinyadTavakoli86/FreeAmir)
+Backend API development and ongoing improvements.
+
+### Drug Type Classification
+A machine learning project focused on classification workflows and model evaluation.
+
+### AI Healthcare Assistant
+An ongoing project exploring backend architecture for health-related workflows, including structured lab-result rules, medication information, and reminders.
+
+---
+
+## 📊 GitHub Overview
 
 <div align="center">
 
-**Thanks for visiting — feel free to explore my repositories and contribute!**
+<img
+  height="165"
+  src="https://github-readme-stats.vercel.app/api?username=DinyadTavakoli86&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github&include_all_commits=true"
+  alt="GitHub statistics"
+/>
+<img
+  height="165"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=DinyadTavakoli86&layout=compact&hide_border=true&theme=tokyonight"
+  alt="Most used programming languages"
+/>
 
+<br/>
+
+<img
+  src="https://streak-stats.demolab.com?user=DinyadTavakoli86&theme=tokyonight&hide_border=true"
+  alt="GitHub contribution streak"
+/>
+
+</div>
+
+---
+
+## 🤝 Connect
+
+<p>
+  <a href="https://github.com/DinyadTavakoli86">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<div align="center">
+  <sub>Building, learning, and improving — one commit at a time.</sub>
 </div>
