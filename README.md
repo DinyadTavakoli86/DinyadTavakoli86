@@ -2,14 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Dinyad%20Tavakoli&fontSize=54&fontColor=F9F3FF&fontAlignY=40&desc=Backend%20Engineering%20%7C%20Machine%20Learning%20%7C%20Applied%20AI&descSize=15&descColor=E5D2F2&descAlignY=62&color=0:140B1B,45:245747,100:397A61" width="100%" alt="Dinyad Tavakoli — Backend Engineering, Machine Learning and Applied AI" />
 
-**Computer Engineering Student · Backend Developer · AI Enthusiast**
+**Backend Developer · AI-Native Application Builder**
 
-Building backend systems and exploring practical applications of Machine Learning and LLMs.
-
-<a href="https://github.com/DinyadTavakoli86">
-  <img src="https://img.shields.io/badge/GitHub-DinyadTavakoli86-24152E?style=flat-square&logo=github&logoColor=F3E8FF" alt="GitHub" />
-</a>
-<img src="https://img.shields.io/badge/Backend%20%2B%20AI-397A61?style=flat-square" alt="Backend and AI" />
+Building scalable backend systems and developing AI-native applications that bring intelligent capabilities into practical software.
 
 </div>
 
