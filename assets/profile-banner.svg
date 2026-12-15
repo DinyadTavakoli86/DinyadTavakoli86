@@ -18,11 +18,23 @@
   <path d="M0 164 C210 190 350 145 540 169 S900 206 1200 156 V220 H0 Z" fill="#10251E" opacity=".22"/>
   <path d="M0 178 C260 205 420 166 650 181 S980 205 1200 174" fill="none" stroke="url(#shine)" stroke-width="2"/>
 
-  <g>
-    <text x="600" y="101" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing=".4" fill="#F1F5F2">Dinyad Tavakoli
-      <animateTransform attributeName="transform" type="translate" values="-16 0;16 0;-16 0" keyTimes="0;0.5;1" keySplines=".42 0 .58 1;.42 0 .58 1" calcMode="spline" dur="6s" repeatCount="indefinite"/>
-    </text>
-  </g>
+  <text x="600" y="101" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing=".4" fill="#F1F5F2">
+      <tspan opacity="1">D<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.02;0.5;0.74;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">i<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.5;0.724;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">n<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.06;0.5;0.708;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">y<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.08;0.5;0.692;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">a<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.1;0.5;0.676;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">d<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.12;0.5;0.66;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">&#160;<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.14;0.5;0.644;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">T<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.16;0.5;0.628;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">a<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.18;0.5;0.612;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">v<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.2;0.5;0.596;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">a<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.22;0.5;0.58;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">k<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.24;0.5;0.564;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">o<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.26;0.5;0.548;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">l<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.28;0.5;0.532;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+      <tspan opacity="1">i<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.3;0.5;0.516;1" calcMode="discrete" dur="7.5s" repeatCount="indefinite"/></tspan>
+  </text>
 
   <text x="600" y="151" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="500" letter-spacing="2.2" fill="#C9E0D2">BACKEND ENGINEERING  ·  MACHINE LEARNING  ·  APPLIED AI</text>
   <circle cx="92" cy="51" r="3" fill="#BFD8C8" opacity=".7"/>
