@@ -13,7 +13,9 @@
 
 ### ✦ About
 
-I develop backend systems and build AI-powered applications using <strong>Python</strong> and <strong>PHP</strong>. My interests include machine learning, LLM integration, and practical AI solutions.
+**Backend Developer** · **AI Application Developer** · **Machine Learning Practitioner**
+
+I build <strong>reliable backend systems</strong> and <strong>AI-powered applications</strong>, while developing <strong>machine learning solutions</strong> for real-world problems. I primarily work with <strong>Python</strong> and <strong>PHP</strong>, integrating <strong>LLMs</strong>, <strong>RAG pipelines</strong>, and <strong>agentic AI workflows</strong> into practical software products.
 
 ### ✦ Tech Stack
 
@@ -50,12 +52,6 @@ I develop backend systems and build AI-powered applications using <strong>Python
 
 </div>
 
-### ✦ Currently Exploring
-
-- Local LLMs and Small Language Models
-- AI integration in backend systems
-- Agentic AI architectures
-
 ### ✦ Selected Projects
 
 <table>
@@ -66,7 +62,7 @@ I develop backend systems and build AI-powered applications using <strong>Python
 
 <sub>BACKEND · PHP · LARAVEL · REST API</sub>
 
-Contributed REST API endpoints.
+Contributed REST API endpoints to an accounting system.
 
 </td>
 <td width="34%" valign="top">
