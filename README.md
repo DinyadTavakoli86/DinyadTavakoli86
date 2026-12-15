@@ -13,9 +13,7 @@
 
 ### ✦ About
 
-**Backend Developer** · **AI Application Developer** · **Machine Learning Practitioner**
-
-I build <strong>reliable backend systems</strong> and <strong>AI-powered applications</strong>, while developing <strong>machine learning solutions</strong> for real-world problems. I primarily work with <strong>Python</strong> and <strong>PHP</strong>, integrating <strong>LLMs</strong>, <strong>RAG pipelines</strong>, and <strong>agentic AI workflows</strong> into practical software products.
+I develop backend systems and build AI-powered applications using <strong>Python</strong> and <strong>PHP</strong>. My interests include machine learning, LLM integration, and practical AI solutions.
 
 ### ✦ Tech Stack
 
@@ -23,27 +21,27 @@ I build <strong>reliable backend systems</strong> and <strong>AI-powered applica
 
 <table>
 <tr>
-<td align="center" width="20%">
+<td align="center" width="16.66%">
   <img src="https://cdn.simpleicons.org/python/3776AB" height="36" alt="Python" />
   <br/><sub><strong>Python</strong></sub>
 </td>
-<td align="center" width="20%">
+<td align="center" width="16.66%">
   <img src="https://cdn.simpleicons.org/php/777BB4" height="36" alt="PHP" />
   <br/><sub><strong>PHP</strong></sub>
 </td>
-<td align="center" width="20%">
+<td align="center" width="16.66%">
   <img src="https://cdn.simpleicons.org/fastapi/009688" height="36" alt="FastAPI" />
   <br/><sub><strong>FastAPI</strong></sub>
 </td>
-<td align="center" width="20%">
+<td align="center" width="16.66%">
   <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="36" alt="scikit-learn" />
   <br/><sub><strong>scikit-learn</strong></sub>
 </td>
-<td align="center" width="20%">
+<td align="center" width="16.66%">
   <img src="https://img.shields.io/badge/CrewAI-5B3CC4?style=flat-square&logo=robotframework&logoColor=white" height="24" alt="CrewAI" />
   <br/><sub><strong>CrewAI</strong></sub>
 </td>
-<td align="center" width="20%">
+<td align="center" width="16.66%">
   <img src="https://img.shields.io/badge/Agentic%20AI-397A61?style=flat-square&logo=probot&logoColor=white" height="24" alt="Agentic AI" />
   <br/><sub><strong>Agentic AI</strong></sub>
 </td>
@@ -51,6 +49,12 @@ I build <strong>reliable backend systems</strong> and <strong>AI-powered applica
 </table>
 
 </div>
+
+### ✦ Currently Exploring
+
+- Local LLMs and Small Language Models
+- AI integration in backend systems
+- Agentic AI architectures
 
 ### ✦ Selected Projects
 
