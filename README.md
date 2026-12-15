@@ -62,7 +62,7 @@ I build <strong>reliable backend systems</strong> and <strong>AI-powered applica
 
 <sub>BACKEND · OPEN-SOURCE CONTRIBUTION · PHP · LARAVEL · REST API</sub>
 
-Contributed REST API endpoints for authentication, invoices, customers, products, services, fiscal years, configuration, and trial balance.
+Contributed REST API endpoints.
 
 [View merged Pull Request #169](https://github.com/Jooyeshgar/FreeAmir/pull/169)
 
