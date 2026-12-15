@@ -4,7 +4,7 @@
 
 **Backend Developer · AI-Native Application Builder**
 
-Building scalable backend systems and developing AI-native applications that bring intelligent capabilities into practical software.
+<p align="center"><strong><em>Building scalable backend systems and developing AI-native applications that bring intelligent capabilities into practical software.</em></strong></p>
 
 </div>
 
