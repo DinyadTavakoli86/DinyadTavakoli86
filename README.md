@@ -5,7 +5,7 @@
 **Backend Developer · AI-Native Application Builder**
 
 <p align="center"><strong><em>Building scalable backend systems and developing AI-native applications that bring intelligent capabilities into practical software.</em></strong></p>
-<p align="center"><a href="mailto:dinyadtavakoli01@gmail.com">dinyadtavakoli01@gmail.com</a></p>
+<p align="center"><a href="mailto:dinyadtavakoli01@gmail.com"><img src="https://img.shields.io/badge/Be%20in%20contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Be in contact" /></a></p>
 
 </div>
 
