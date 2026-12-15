@@ -64,8 +64,6 @@ I build <strong>reliable backend systems</strong> and <strong>AI-powered applica
 
 Contributed REST API endpoints.
 
-[View merged Pull Request #169](https://github.com/Jooyeshgar/FreeAmir/pull/169)
-
 </td>
 <td width="50%" valign="top">
 
