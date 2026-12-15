@@ -56,35 +56,33 @@ I build <strong>reliable backend systems</strong> and <strong>AI-powered applica
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 **[FreeAmir](https://github.com/DinyadTavakoli86/FreeAmir)**
 
-<sub>BACKEND · OPEN-SOURCE CONTRIBUTION · PHP · LARAVEL · REST API</sub>
+<sub>BACKEND · PHP · LARAVEL · REST API</sub>
 
 Contributed REST API endpoints.
 
 </td>
-<td width="50%" valign="top">
+<td width="34%" valign="top">
 
 **[Online Retail Customer Segmentation](https://github.com/DinyadTavakoli86/machine-learning-projects/tree/main/Online-Retail-Customer-Segmentation)**
 
-<sub>MACHINE LEARNING · UNSUPERVISED LEARNING</sub>
+<sub>MACHINE LEARNING · CLUSTERING</sub>
 
-RFM-based customer segmentation using behavioral feature engineering and Ward hierarchical clustering. Identified six customer segments, achieving a Silhouette Score of **0.586** and Bootstrap stability (ARI) of **0.859**.
+RFM-based customer segmentation with Ward clustering. **6 segments · Silhouette: 0.586 · ARI: 0.859**
 
-[View interactive project report](https://htmlpreview.github.io/?https://github.com/DinyadTavakoli86/machine-learning-projects/blob/main/Online-Retail-Customer-Segmentation/docs/index.html)
+[Project report](https://htmlpreview.github.io/?https://github.com/DinyadTavakoli86/machine-learning-projects/blob/main/Online-Retail-Customer-Segmentation/docs/index.html)
 
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+<td width="33%" valign="top">
 
 **[Heart Disease Prediction](https://github.com/DinyadTavakoli86/machine-learning-projects/tree/main/Heart-Disease)**
 
-<sub>APPLIED MACHINE LEARNING · SVM · MODEL OPTIMIZATION · SHAP · EXPLAINABLE AI</sub>
+<sub>APPLIED ML · SVM · SHAP</sub>
 
-Compared multiple machine learning models, optimized an RBF-SVM classifier with threshold tuning, and used SHAP to interpret model predictions.
+Compared ML models, optimized an RBF-SVM with threshold tuning, and explained predictions using SHAP.
 
 </td>
 </tr>
