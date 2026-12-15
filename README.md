@@ -23,19 +23,30 @@ Computer Engineering student focused on **Python backend development** and **app
 
 <div align="center">
 
-**BACKEND & TOOLS**
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,git,github&theme=dark" alt="Python, FastAPI, SQLite, Git and GitHub" />
-
-**DATA & MACHINE LEARNING**
-
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn&theme=dark" alt="NumPy, Pandas and scikit-learn" />
-
-**GENERATIVE AI**
-
-<img src="https://img.shields.io/badge/OpenAI_API-24152E?style=flat-square&logo=openai&logoColor=D8B4E8" alt="OpenAI API" />
-<img src="https://img.shields.io/badge/LangChain-33203F?style=flat-square&logo=chainlink&logoColor=E9D5FF" alt="LangChain" />
-<img src="https://img.shields.io/badge/CrewAI-4C2B60?style=flat-square&logoColor=F3E8FF" alt="CrewAI" />
+<table>
+<tr>
+<td align="center" width="20%">
+  <img src="https://cdn.simpleicons.org/python/3776AB" height="36" alt="Python" />
+  <br/><sub>**Python**</sub>
+</td>
+<td align="center" width="20%">
+  <img src="https://cdn.simpleicons.org/fastapi/009688" height="36" alt="FastAPI" />
+  <br/><sub>**FastAPI**</sub>
+</td>
+<td align="center" width="20%">
+  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="36" alt="scikit-learn" />
+  <br/><sub>**scikit-learn**</sub>
+</td>
+<td align="center" width="20%">
+  <img src="https://img.shields.io/badge/CrewAI-5B3CC4?style=flat-square&logo=robotframework&logoColor=white" height="24" alt="CrewAI" />
+  <br/><sub>**CrewAI**</sub>
+</td>
+<td align="center" width="20%">
+  <img src="https://img.shields.io/badge/Agentic%20AI-397A61?style=flat-square&logo=probot&logoColor=white" height="24" alt="Agentic AI" />
+  <br/><sub>**Agentic AI**</sub>
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -54,20 +65,22 @@ Backend API development and ongoing improvements.
 </td>
 <td width="50%" valign="top">
 
-**Drug Type Classification**
+**[Drug Type Classification](https://github.com/DinyadTavakoli86/machine-learning-projects/tree/main/Drug200-Decision-Tree)**
 
 <sub>MACHINE LEARNING · CLASSIFICATION</sub>
 
-A classification project focused on model training and evaluation.
+A Decision Tree pipeline with preprocessing, hyperparameter tuning, evaluation, and model persistence.
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-**AI Healthcare Assistant** · <sub>FASTAPI · AI APPLICATION</sub>
+**[Online Retail Customer Segmentation](https://github.com/DinyadTavakoli86/machine-learning-projects/tree/main/Online-Retail-Customer-Segmentation)** · <sub>MACHINE LEARNING · CUSTOMER ANALYTICS</sub>
 
-An ongoing project exploring backend workflows for lab results, medication information, and reminders.
+RFM-based customer segmentation using behavioral feature engineering and Ward hierarchical clustering. Identified six actionable customer segments, with a Silhouette Score of **0.586** and bootstrap stability (ARI) of **0.859**.
+
+[View interactive project report](https://htmlpreview.github.io/?https://github.com/DinyadTavakoli86/machine-learning-projects/blob/main/Online-Retail-Customer-Segmentation/docs/index.html)
 
 </td>
 </tr>
