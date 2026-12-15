@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=Dinyad%20Tavakoli&fontSize=54&fontColor=F1F5F2&fontAlignY=40&desc=Backend%20Engineering%20%7C%20Machine%20Learning%20%7C%20Applied%20AI&descSize=15&descColor=BFD8C8&descAlignY=62&color=0:14251F,45:245747,100:397A61" width="100%" alt="Dinyad Tavakoli — Backend Engineering, Machine Learning and Applied AI" />
+<img src="https://raw.githubusercontent.com/DinyadTavakoli86/DinyadTavakoli86/main/assets/profile-banner.svg?v=c8fd1a1" width="100%" alt="Dinyad Tavakoli — Backend Engineering, Machine Learning and Applied AI" />
 
 **Backend Developer · AI-Native Application Builder**
 
