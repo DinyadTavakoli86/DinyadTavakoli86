@@ -13,7 +13,9 @@
 
 ### ✦ About
 
-Computer Engineering student focused on **Python backend development** and **applied AI**. I build APIs with FastAPI, practice Machine Learning, and explore LLM applications, RAG, and AI agents. I also work with SQLAlchemy and Alembic for database-driven applications.
+**Backend Developer** · **AI Application Developer** · **Machine Learning Practitioner**
+
+I build <strong>reliable backend systems</strong> and <strong>AI-powered applications</strong>, while developing <strong>machine learning solutions</strong> for real-world problems. I primarily work with <strong>Python</strong> and <strong>PHP</strong>, integrating <strong>LLMs</strong>, <strong>RAG pipelines</strong>, and <strong>agentic AI workflows</strong> into practical software products.
 
 ### ✦ Tech Stack
 
