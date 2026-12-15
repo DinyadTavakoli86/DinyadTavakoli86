@@ -5,6 +5,7 @@
 **Backend Developer · AI-Native Application Builder**
 
 <p align="center"><strong><em>Building scalable backend systems and developing AI-native applications that bring intelligent capabilities into practical software.</em></strong></p>
+<p align="center"><a href="mailto:dinyadtavakoli01@gmail.com">dinyadtavakoli01@gmail.com</a></p>
 
 </div>
 
