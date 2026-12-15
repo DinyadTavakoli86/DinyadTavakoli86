@@ -27,23 +27,23 @@ Computer Engineering student focused on **Python backend development** and **app
 <tr>
 <td align="center" width="20%">
   <img src="https://cdn.simpleicons.org/python/3776AB" height="36" alt="Python" />
-  <br/><sub>**Python**</sub>
+  <br/><sub><strong>Python</strong></sub>
 </td>
 <td align="center" width="20%">
   <img src="https://cdn.simpleicons.org/fastapi/009688" height="36" alt="FastAPI" />
-  <br/><sub>**FastAPI**</sub>
+  <br/><sub><strong>FastAPI</strong></sub>
 </td>
 <td align="center" width="20%">
   <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" height="36" alt="scikit-learn" />
-  <br/><sub>**scikit-learn**</sub>
+  <br/><sub><strong>scikit-learn</strong></sub>
 </td>
 <td align="center" width="20%">
   <img src="https://img.shields.io/badge/CrewAI-5B3CC4?style=flat-square&logo=robotframework&logoColor=white" height="24" alt="CrewAI" />
-  <br/><sub>**CrewAI**</sub>
+  <br/><sub><strong>CrewAI</strong></sub>
 </td>
 <td align="center" width="20%">
   <img src="https://img.shields.io/badge/Agentic%20AI-397A61?style=flat-square&logo=probot&logoColor=white" height="24" alt="Agentic AI" />
-  <br/><sub>**Agentic AI**</sub>
+  <br/><sub><strong>Agentic AI</strong></sub>
 </td>
 </tr>
 </table>
