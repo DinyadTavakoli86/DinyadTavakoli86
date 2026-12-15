@@ -73,7 +73,6 @@ Contributed REST API endpoints.
 
 Analyzed shopping behavior to group customers by their purchasing patterns.
 
-[View project](https://htmlpreview.github.io/?https://github.com/DinyadTavakoli86/machine-learning-projects/blob/main/Online-Retail-Customer-Segmentation/docs/index.html)
 
 </td>
 <td width="33%" valign="top">
