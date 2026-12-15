@@ -1,10 +1,6 @@
 <div align="center">
 
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&height=250&section=header&text=Dinyad%20Tavakoli&fontSize=58&fontColor=F9F3FF&fontAlignY=38&desc=BACKEND%20ENGINEERING%20%20%E2%80%A2%20%20MACHINE%20LEARNING%20%20%E2%80%A2%20%20AI&descSize=15&descColor=E5D2F2&descAlignY=59&animation=fadeIn&color=0:140B1B,45:3D2050,100:8155A0"
-  width="100%"
-  alt="Dinyad Tavakoli — Backend Engineering, Machine Learning and AI"
-/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&section=header&text=Dinyad%20Tavakoli&fontSize=58&fontColor=F9F3FF&fontAlignY=38&desc=BACKEND%20ENGINEERING%20%20%E2%80%A2%20%20MACHINE%20LEARNING%20%20%E2%80%A2%20%20AI&descSize=15&descColor=E5D2F2&descAlignY=59&animation=fadeIn&color=0:140B1B,45:245747,100:397A61" width="100%" alt="Dinyad Tavakoli — Backend Engineering, Machine Learning and Applied AI" />
 
 <br/>
 
@@ -19,7 +15,7 @@
   <img src="https://img.shields.io/badge/GitHub-DinyadTavakoli86-24152E?style=for-the-badge&logo=github&logoColor=F3E8FF" alt="GitHub" />
 </a>
 &nbsp;
-<img src="https://img.shields.io/badge/FOCUS-BACKEND%20%2B%20AI-3D2050?style=for-the-badge&labelColor=180F20&color=70448A" alt="Backend and AI focus" />
+<img src="https://img.shields.io/badge/FOCUS-BACKEND%20%2B%20AI-3D2050?style=for-the-badge&labelColor=180F20&color=397A61" alt="Backend and AI focus" />
 
 </div>
 
@@ -28,6 +24,8 @@
 <div align="center">
 
 ### `Ideas → Engineering → Impact`
+
+<img src="https://img.shields.io/badge/BUILD%20WITH-PURPOSE-245747?style=flat-square&labelColor=24152E" alt="Build with purpose" />
 
 *I enjoy turning concepts into practical software — from backend APIs to intelligent applications.*
 
@@ -57,7 +55,7 @@ I care about writing understandable code, learning the engineering behind the to
 
 **CURRENT FOCUS**
 
-<img src="https://img.shields.io/badge/01-Python%20Backend-24152E?style=for-the-badge&logo=python&logoColor=D8B4E8" alt="Python backend" />
+<img src="https://img.shields.io/badge/01-Python%20Backend-24152E?style=for-the-badge&logo=python&logoColor=9ED9B8" alt="Python backend" />
 <br/><br/>
 <img src="https://img.shields.io/badge/02-Machine%20Learning-33203F?style=for-the-badge&logo=scikitlearn&logoColor=E9D5FF" alt="Machine learning" />
 <br/><br/>
@@ -149,7 +147,7 @@ Backend API development and ongoing improvements.
 
 <h3>◈ &nbsp; Drug Type Classification</h3>
 
-<img src="https://img.shields.io/badge/MACHINE%20LEARNING-70448A?style=flat-square" alt="Machine learning" />
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-397A61?style=flat-square" alt="Machine learning" />
 <img src="https://img.shields.io/badge/CLASSIFICATION-33203F?style=flat-square" alt="Classification" />
 
 A machine learning project focused on classification workflows and model evaluation.
@@ -186,11 +184,11 @@ An ongoing project exploring backend workflows for lab results, medication infor
 
 <br/><br/>
 
-<img width="88%" src="https://streak-stats.demolab.com?user=DinyadTavakoli86&hide_border=true&background=140B1B&ring=C08AD8&fire=E9C9F5&currStreakLabel=D8B4E8&sideLabels=EADCF2&dates=AA96B5" alt="GitHub contribution streak" />
+<img width="88%" src="https://streak-stats.demolab.com?user=DinyadTavakoli86&hide_border=true&background=140B1B&ring=C08AD8&fire=B5E4C8&currStreakLabel=D8B4E8&sideLabels=EADCF2&dates=AA96B5" alt="GitHub contribution streak" />
 
 <br/><br/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=DinyadTavakoli86&bg_color=140B1B&color=EADCF2&line=B58ACB&point=E9C9F5&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=DinyadTavakoli86&bg_color=140B1B&color=EADCF2&line=6FAF8D&point=B5E4C8&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
 
 </div>
 
@@ -206,7 +204,7 @@ An ongoing project exploring backend workflows for lab results, medication infor
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8155A0,55:3D2050,100:140B1B&height=110&section=footer" width="100%" alt="Purple footer decoration" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:397A61,55:245747,100:140B1B&height=110&section=footer" width="100%" alt="Purple and emerald glass footer" />
 
 <sub><i>Build with curiosity. Improve with every iteration.</i></sub>
 
