@@ -71,9 +71,9 @@ Contributed REST API endpoints.
 
 <sub>MACHINE LEARNING · CLUSTERING</sub>
 
-RFM-based customer segmentation with Ward clustering. **6 segments · Silhouette: 0.586 · ARI: 0.859**
+Analyzed shopping behavior to group customers by their purchasing patterns.
 
-[Project report](https://htmlpreview.github.io/?https://github.com/DinyadTavakoli86/machine-learning-projects/blob/main/Online-Retail-Customer-Segmentation/docs/index.html)
+[View project](https://htmlpreview.github.io/?https://github.com/DinyadTavakoli86/machine-learning-projects/blob/main/Online-Retail-Customer-Segmentation/docs/index.html)
 
 </td>
 <td width="33%" valign="top">
@@ -82,7 +82,7 @@ RFM-based customer segmentation with Ward clustering. **6 segments · Silhouette
 
 <sub>APPLIED ML · SVM · SHAP</sub>
 
-Compared ML models, optimized an RBF-SVM with threshold tuning, and explained predictions using SHAP.
+Developed machine learning models to explore patterns related to heart disease.
 
 </td>
 </tr>
