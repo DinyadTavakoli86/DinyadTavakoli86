@@ -60,29 +60,33 @@ I build <strong>reliable backend systems</strong> and <strong>AI-powered applica
 
 **[FreeAmir](https://github.com/DinyadTavakoli86/FreeAmir)**
 
-<sub>BACKEND · API DEVELOPMENT</sub>
+<sub>BACKEND · OPEN-SOURCE CONTRIBUTION · PHP · LARAVEL · REST API</sub>
 
-Backend API development and ongoing improvements.
+Contributed REST API endpoints for authentication, invoices, customers, products, services, fiscal years, configuration, and trial balance.
+
+[View merged Pull Request #169](https://github.com/Jooyeshgar/FreeAmir/pull/169)
 
 </td>
 <td width="50%" valign="top">
 
-**[Drug Type Classification](https://github.com/DinyadTavakoli86/machine-learning-projects/tree/main/Drug200-Decision-Tree)**
+**[Online Retail Customer Segmentation](https://github.com/DinyadTavakoli86/machine-learning-projects/tree/main/Online-Retail-Customer-Segmentation)**
 
-<sub>MACHINE LEARNING · CLASSIFICATION</sub>
+<sub>MACHINE LEARNING · UNSUPERVISED LEARNING</sub>
 
-A Decision Tree pipeline with preprocessing, hyperparameter tuning, evaluation, and model persistence.
+RFM-based customer segmentation using behavioral feature engineering and Ward hierarchical clustering. Identified six customer segments, achieving a Silhouette Score of **0.586** and Bootstrap stability (ARI) of **0.859**.
+
+[View interactive project report](https://htmlpreview.github.io/?https://github.com/DinyadTavakoli86/machine-learning-projects/blob/main/Online-Retail-Customer-Segmentation/docs/index.html)
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-**[Online Retail Customer Segmentation](https://github.com/DinyadTavakoli86/machine-learning-projects/tree/main/Online-Retail-Customer-Segmentation)** · <sub>MACHINE LEARNING · CUSTOMER ANALYTICS</sub>
+**[Heart Disease Prediction](https://github.com/DinyadTavakoli86/machine-learning-projects/tree/main/Heart-Disease)**
 
-RFM-based customer segmentation using behavioral feature engineering and Ward hierarchical clustering. Identified six actionable customer segments, with a Silhouette Score of **0.586** and bootstrap stability (ARI) of **0.859**.
+<sub>APPLIED MACHINE LEARNING · SVM · MODEL OPTIMIZATION · SHAP · EXPLAINABLE AI</sub>
 
-[View interactive project report](https://htmlpreview.github.io/?https://github.com/DinyadTavakoli86/machine-learning-projects/blob/main/Online-Retail-Customer-Segmentation/docs/index.html)
+Compared multiple machine learning models, optimized an RBF-SVM classifier with threshold tuning, and used SHAP to interpret model predictions.
 
 </td>
 </tr>
